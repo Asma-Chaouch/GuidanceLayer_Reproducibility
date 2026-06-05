@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ai-controller
+  namespace: webhook-scheduling
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: ai-controller
+  template:
+    metadata:
+      labels:
+        app: ai-controller
+    spec:
+      serviceAccountName: controller-sa
+      containers:
+        - name: controller
+          image: controller-ai:v1
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8080
+          env:
+            - name: MODEL_PATH
+              value: /app/models/random_forest_model.joblib

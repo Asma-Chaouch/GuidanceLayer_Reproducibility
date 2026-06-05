@@ -1,0 +1,216 @@
+[RF_CLASSIFICATION] workload=general_purpose latency=460.328
+[POD_RECREATION] pod=pod-gp-33 workload=general_purpose latency=551.536ms
+[TOTAL] pod=pod-gp-33 workload=general_purpose latency=600.663ms
+[RF_CLASSIFICATION] workload=general_purpose latency=407.525
+[POD_RECREATION] pod=pod-gp-34 workload=general_purpose latency=470.899ms
+[TOTAL] pod=pod-gp-34 workload=general_purpose latency=498.349ms
+[RF_CLASSIFICATION] workload=general_purpose latency=459.069
+[POD_RECREATION] pod=pod-gp-35 workload=general_purpose latency=536.200ms
+[TOTAL] pod=pod-gp-35 workload=general_purpose latency=574.941ms
+[RF_CLASSIFICATION] workload=general_purpose latency=603.719
+[POD_RECREATION] pod=pod-gp-36 workload=general_purpose latency=700.368ms
+[TOTAL] pod=pod-gp-36 workload=general_purpose latency=730.469ms
+[RF_CLASSIFICATION] workload=general_purpose latency=560.848
+[POD_RECREATION] pod=pod-gp-37 workload=general_purpose latency=664.864ms
+[TOTAL] pod=pod-gp-37 workload=general_purpose latency=695.041ms
+[RF_CLASSIFICATION] workload=general_purpose latency=452.137
+[POD_RECREATION] pod=pod-gp-38 workload=general_purpose latency=528.208ms
+[TOTAL] pod=pod-gp-38 workload=general_purpose latency=565.788ms
+[RF_CLASSIFICATION] workload=general_purpose latency=472.953
+[POD_RECREATION] pod=pod-gp-39 workload=general_purpose latency=540.355ms
+[TOTAL] pod=pod-gp-39 workload=general_purpose latency=576.442ms
+[RF_CLASSIFICATION] workload=general_purpose latency=476.556
+[POD_RECREATION] pod=pod-gp-40 workload=general_purpose latency=540.660ms
+[TOTAL] pod=pod-gp-40 workload=general_purpose latency=576.037ms
+[RF_CLASSIFICATION] workload=general_purpose latency=513.830
+[POD_RECREATION] pod=pod-gp-41 workload=general_purpose latency=590.185ms
+[TOTAL] pod=pod-gp-41 workload=general_purpose latency=615.275ms
+[RF_CLASSIFICATION] workload=general_purpose latency=623.141
+[POD_RECREATION] pod=pod-gp-42 workload=general_purpose latency=706.302ms
+[TOTAL] pod=pod-gp-42 workload=general_purpose latency=732.904ms
+[RF_CLASSIFICATION] workload=general_purpose latency=555.525
+[POD_RECREATION] pod=pod-gp-43 workload=general_purpose latency=623.355ms
+[TOTAL] pod=pod-gp-43 workload=general_purpose latency=664.023ms
+[RF_CLASSIFICATION] workload=memory_optimized latency=530.671
+[POD_RECREATION] pod=pod-mo-41 workload=memory_optimized latency=619.468ms
+[TOTAL] pod=pod-mo-41 workload=memory_optimized latency=657.616ms
+[RF_CLASSIFICATION] workload=memory_optimized latency=480.453
+[POD_RECREATION] pod=pod-mo-42 workload=memory_optimized latency=552.946ms
+[TOTAL] pod=pod-mo-42 workload=memory_optimized latency=580.446ms
+[RF_CLASSIFICATION] workload=general_purpose latency=526.955
+[POD_RECREATION] pod=pod-gp-44 workload=general_purpose latency=593.813ms
+[TOTAL] pod=pod-gp-44 workload=general_purpose latency=631.301ms
+[RF_CLASSIFICATION] workload=general_purpose latency=604.361
+[POD_RECREATION] pod=pod-gp-45 workload=general_purpose latency=686.375ms
+[TOTAL] pod=pod-gp-45 workload=general_purpose latency=714.510ms
+[RF_CLASSIFICATION] workload=general_purpose latency=516.794
+[POD_RECREATION] pod=pod-gp-46 workload=general_purpose latency=592.316ms
+[TOTAL] pod=pod-gp-46 workload=general_purpose latency=620.156ms
+[RF_CLASSIFICATION] workload=general_purpose latency=504.820
+[POD_RECREATION] pod=pod-gp-47 workload=general_purpose latency=573.836ms
+[TOTAL] pod=pod-gp-47 workload=general_purpose latency=605.061ms
+[RF_CLASSIFICATION] workload=general_purpose latency=536.563
+[POD_RECREATION] pod=pod-gp-48 workload=general_purpose latency=605.650ms
+[TOTAL] pod=pod-gp-48 workload=general_purpose latency=633.959ms
+[RF_CLASSIFICATION] workload=memory_optimized latency=536.817
+[POD_RECREATION] pod=pod-mo-43 workload=memory_optimized latency=618.762ms
+[TOTAL] pod=pod-mo-43 workload=memory_optimized latency=648.398ms
+[RF_CLASSIFICATION] workload=memory_optimized latency=533.841
+[POD_RECREATION] pod=pod-mo-44 workload=memory_optimized latency=604.036ms
+[TOTAL] pod=pod-mo-44 workload=memory_optimized latency=636.369ms
+[RF_CLASSIFICATION] workload=general_purpose latency=653.982
+[POD_RECREATION] pod=pod-gp-49 workload=general_purpose latency=758.065ms
+[TOTAL] pod=pod-gp-49 workload=general_purpose latency=784.863ms
+[RF_CLASSIFICATION] workload=general_purpose latency=882.244
+[POD_RECREATION] pod=pod-gp-50 workload=general_purpose latency=994.968ms
+[TOTAL] pod=pod-gp-50 workload=general_purpose latency=1032.416ms
+[RF_CLASSIFICATION] workload=general_purpose latency=823.293
+[POD_RECREATION] pod=pod-gp-51 workload=general_purpose latency=962.470ms
+[TOTAL] pod=pod-gp-51 workload=general_purpose latency=1005.478ms
+[RF_CLASSIFICATION] workload=memory_optimized latency=754.695
+[POD_RECREATION] pod=pod-mo-45 workload=memory_optimized latency=858.254ms
+[TOTAL] pod=pod-mo-45 workload=memory_optimized latency=885.540ms
+[RF_CLASSIFICATION] workload=memory_optimized latency=679.209
+[POD_RECREATION] pod=pod-mo-46 workload=memory_optimized latency=772.768ms
+[TOTAL] pod=pod-mo-46 workload=memory_optimized latency=821.082ms
+[RF_CLASSIFICATION] workload=general_purpose latency=652.885
+[POD_RECREATION] pod=pod-gp-52 workload=general_purpose latency=737.348ms
+[TOTAL] pod=pod-gp-52 workload=general_purpose latency=770.300ms
+[RF_CLASSIFICATION] workload=memory_optimized latency=558.091
+[POD_RECREATION] pod=pod-mo-47 workload=memory_optimized latency=650.038ms
+[TOTAL] pod=pod-mo-47 workload=memory_optimized latency=685.449ms
+[RF_CLASSIFICATION] workload=memory_optimized latency=880.310
+[POD_RECREATION] pod=pod-mo-48 workload=memory_optimized latency=992.122ms
+[TOTAL] pod=pod-mo-48 workload=memory_optimized latency=1028.144ms
+[RF_CLASSIFICATION] workload=memory_optimized latency=788.696
+[POD_RECREATION] pod=pod-mo-49 workload=memory_optimized latency=858.756ms
+[TOTAL] pod=pod-mo-49 workload=memory_optimized latency=896.041ms
+[RF_CLASSIFICATION] workload=memory_optimized latency=533.428
+[POD_RECREATION] pod=pod-mo-50 workload=memory_optimized latency=599.927ms
+[TOTAL] pod=pod-mo-50 workload=memory_optimized latency=633.344ms
+[RF_CLASSIFICATION] workload=memory_optimized latency=517.877
+[POD_RECREATION] pod=pod-mo-51 workload=memory_optimized latency=599.717ms
+[TOTAL] pod=pod-mo-51 workload=memory_optimized latency=640.940ms
+[RF_CLASSIFICATION] workload=general_purpose latency=642.708
+[POD_RECREATION] pod=pod-gp-53 workload=general_purpose latency=747.473ms
+[TOTAL] pod=pod-gp-53 workload=general_purpose latency=782.789ms
+[RF_CLASSIFICATION] workload=memory_optimized latency=713.461
+[POD_RECREATION] pod=pod-mo-52 workload=memory_optimized latency=784.692ms
+[TOTAL] pod=pod-mo-52 workload=memory_optimized latency=831.282ms
+[RF_CLASSIFICATION] workload=memory_optimized latency=652.173
+[POD_RECREATION] pod=pod-mo-53 workload=memory_optimized latency=741.369ms
+[TOTAL] pod=pod-mo-53 workload=memory_optimized latency=775.784ms
+[RF_CLASSIFICATION] workload=memory_optimized latency=679.644
+[POD_RECREATION] pod=pod-mo-54 workload=memory_optimized latency=795.535ms
+[TOTAL] pod=pod-mo-54 workload=memory_optimized latency=832.210ms
+[RF_CLASSIFICATION] workload=general_purpose latency=953.459
+[POD_RECREATION] pod=pod-gp-54 workload=general_purpose latency=1073.303ms
+[TOTAL] pod=pod-gp-54 workload=general_purpose latency=1110.567ms
+[RF_CLASSIFICATION] workload=general_purpose latency=1103.568
+[POD_RECREATION] pod=pod-gp-55 workload=general_purpose latency=1220.958ms
+[TOTAL] pod=pod-gp-55 workload=general_purpose latency=1256.685ms
+[RF_CLASSIFICATION] workload=general_purpose latency=1002.375
+[POD_RECREATION] pod=pod-gp-56 workload=general_purpose latency=1135.719ms
+[TOTAL] pod=pod-gp-56 workload=general_purpose latency=1164.944ms
+[RF_CLASSIFICATION] workload=memory_optimized latency=1059.165
+[POD_RECREATION] pod=pod-mo-55 workload=memory_optimized latency=1187.023ms
+[TOTAL] pod=pod-mo-55 workload=memory_optimized latency=1213.712ms
+[RF_CLASSIFICATION] workload=general_purpose latency=1279.661
+[POD_RECREATION] pod=pod-gp-57 workload=general_purpose latency=1382.441ms
+[TOTAL] pod=pod-gp-57 workload=general_purpose latency=1412.641ms
+[RF_CLASSIFICATION] workload=general_purpose latency=1863.851
+[POD_RECREATION] pod=pod-gp-58 workload=general_purpose latency=2163.992ms
+[TOTAL] pod=pod-gp-58 workload=general_purpose latency=2212.566ms
+[RF_CLASSIFICATION] workload=general_purpose latency=1911.359
+[POD_RECREATION] pod=pod-gp-59 workload=general_purpose latency=2021.231ms
+[TOTAL] pod=pod-gp-59 workload=general_purpose latency=2048.950ms
+[RF_CLASSIFICATION] workload=general_purpose latency=1695.012
+[POD_RECREATION] pod=pod-gp-60 workload=general_purpose latency=1839.842ms
+[TOTAL] pod=pod-gp-60 workload=general_purpose latency=1860.820ms
+[RF_CLASSIFICATION] workload=general_purpose latency=1132.486
+[POD_RECREATION] pod=pod-gp-61 workload=general_purpose latency=1250.979ms
+[TOTAL] pod=pod-gp-61 workload=general_purpose latency=1304.342ms
+[RF_CLASSIFICATION] workload=memory_optimized latency=1397.607
+[POD_RECREATION] pod=pod-mo-56 workload=memory_optimized latency=1510.624ms
+[TOTAL] pod=pod-mo-56 workload=memory_optimized latency=1548.146ms
+[RF_CLASSIFICATION] workload=general_purpose latency=1655.421
+[POD_RECREATION] pod=pod-gp-62 workload=general_purpose latency=1890.199ms
+[TOTAL] pod=pod-gp-62 workload=general_purpose latency=1914.571ms
+[RF_CLASSIFICATION] workload=compute_optimized latency=941.719
+[RF_CLASSIFICATION] workload=memory_optimized latency=2193.557
+[POD_RECREATION] pod=pod-mo-57 workload=memory_optimized latency=2310.352ms
+[TOTAL] pod=pod-mo-57 workload=memory_optimized latency=2353.747ms
+[RF_CLASSIFICATION] workload=general_purpose latency=1204.570
+[POD_RECREATION] pod=pod-gp-63 workload=general_purpose latency=1301.308ms
+[TOTAL] pod=pod-gp-63 workload=general_purpose latency=1331.029ms
+[RF_CLASSIFICATION] workload=general_purpose latency=890.425
+[POD_RECREATION] pod=pod-gp-64 workload=general_purpose latency=1004.248ms
+[TOTAL] pod=pod-gp-64 workload=general_purpose latency=1035.475ms
+[RF_CLASSIFICATION] workload=general_purpose latency=942.345
+[POD_RECREATION] pod=pod-gp-65 workload=general_purpose latency=1021.398ms
+[TOTAL] pod=pod-gp-65 workload=general_purpose latency=1060.991ms
+[RF_CLASSIFICATION] workload=compute_optimized latency=227.585
+[RF_CLASSIFICATION] workload=compute_optimized latency=201.933
+[RF_CLASSIFICATION] workload=general_purpose latency=761.356
+[POD_RECREATION] pod=pod-gp-66 workload=general_purpose latency=889.572ms
+[TOTAL] pod=pod-gp-66 workload=general_purpose latency=926.233ms
+[RF_CLASSIFICATION] workload=compute_optimized latency=321.452
+[RF_CLASSIFICATION] workload=general_purpose latency=768.399
+[POD_RECREATION] pod=pod-gp-67 workload=general_purpose latency=854.608ms
+[TOTAL] pod=pod-gp-67 workload=general_purpose latency=882.831ms
+[RF_CLASSIFICATION] workload=compute_optimized latency=338.509
+[RF_CLASSIFICATION] workload=compute_optimized latency=227.105
+[RF_CLASSIFICATION] workload=compute_optimized latency=204.324
+[RF_CLASSIFICATION] workload=compute_optimized latency=282.800
+[RF_CLASSIFICATION] workload=compute_optimized latency=242.003
+[RF_CLASSIFICATION] workload=general_purpose latency=846.408
+[POD_RECREATION] pod=pod-gp-68 workload=general_purpose latency=937.985ms
+[TOTAL] pod=pod-gp-68 workload=general_purpose latency=975.001ms
+[RF_CLASSIFICATION] workload=memory_optimized latency=1163.369
+[RF_CLASSIFICATION] workload=compute_optimized latency=555.139
+[POD_RECREATION] pod=pod-mo-58 workload=memory_optimized latency=1272.882ms
+[TOTAL] pod=pod-mo-58 workload=memory_optimized latency=1304.610ms
+[RF_CLASSIFICATION] workload=compute_optimized latency=266.698
+[RF_CLASSIFICATION] workload=memory_optimized latency=742.305
+[POD_RECREATION] pod=pod-mo-59 workload=memory_optimized latency=844.126ms
+[TOTAL] pod=pod-mo-59 workload=memory_optimized latency=880.875ms
+[RF_CLASSIFICATION] workload=memory_optimized latency=1083.372
+[POD_RECREATION] pod=pod-mo-60 workload=memory_optimized latency=1183.704ms
+[TOTAL] pod=pod-mo-60 workload=memory_optimized latency=1220.393ms
+[RF_CLASSIFICATION] workload=compute_optimized latency=561.643
+[RF_CLASSIFICATION] workload=memory_optimized latency=1332.151
+[RF_CLASSIFICATION] workload=compute_optimized latency=233.376
+[RF_CLASSIFICATION] workload=general_purpose latency=817.729
+[POD_RECREATION] pod=pod-gp-69 workload=general_purpose latency=910.538ms
+[TOTAL] pod=pod-gp-69 workload=general_purpose latency=935.243ms
+[RF_CLASSIFICATION] workload=memory_optimized latency=1127.667
+[RF_CLASSIFICATION] workload=memory_optimized latency=1350.317
+[RF_CLASSIFICATION] workload=compute_optimized latency=832.625
+[RF_CLASSIFICATION] workload=memory_optimized latency=1772.360
+[RF_CLASSIFICATION] workload=general_purpose latency=772.964
+[POD_RECREATION] pod=pod-gp-70 workload=general_purpose latency=844.495ms
+[TOTAL] pod=pod-gp-70 workload=general_purpose latency=873.080ms
+[RF_CLASSIFICATION] workload=memory_optimized latency=973.231
+[RF_CLASSIFICATION] workload=compute_optimized latency=471.235
+[RF_CLASSIFICATION] workload=compute_optimized latency=270.090
+[RF_CLASSIFICATION] workload=memory_optimized latency=758.884
+[RF_CLASSIFICATION] workload=general_purpose latency=1085.293
+[POD_RECREATION] pod=pod-gp-71 workload=general_purpose latency=1271.699ms
+[TOTAL] pod=pod-gp-71 workload=general_purpose latency=1305.461ms
+[RF_CLASSIFICATION] workload=memory_optimized latency=1164.139
+[RF_CLASSIFICATION] workload=compute_optimized latency=226.745
+[RF_CLASSIFICATION] workload=general_purpose latency=880.562
+[RF_CLASSIFICATION] workload=general_purpose latency=1192.952
+[RF_CLASSIFICATION] workload=memory_optimized latency=1729.363
+[RF_CLASSIFICATION] workload=compute_optimized latency=2089.161
+[RF_CLASSIFICATION] workload=memory_optimized latency=4586.593
+[RF_CLASSIFICATION] workload=compute_optimized latency=2619.826
+[RF_CLASSIFICATION] workload=compute_optimized latency=3824.082
+[RF_CLASSIFICATION] workload=general_purpose latency=10109.148
+[RF_CLASSIFICATION] workload=memory_optimized latency=11859.343
+[RF_CLASSIFICATION] workload=memory_optimized latency=12527.632
+[RF_CLASSIFICATION] workload=memory_optimized latency=12410.462
+[RF_CLASSIFICATION] workload=memory_optimized latency=11742.515
+[RF_CLASSIFICATION] workload=memory_optimized latency=10142.143
+[RF_CLASSIFICATION] workload=general_purpose latency=11672.600
+[RF_CLASSIFICATION] workload=memory_optimized latency=9477.282

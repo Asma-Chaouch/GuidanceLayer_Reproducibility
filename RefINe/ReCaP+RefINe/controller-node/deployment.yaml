@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: node-controller
+  namespace: webhook-scheduling
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: node-controller
+  template:
+    metadata:
+      labels:
+        app: node-controller
+    spec:
+      serviceAccountName: controller-sa
+      containers:
+        - name: controller
+          image: controller-node:v1
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8080

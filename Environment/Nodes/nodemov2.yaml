@@ -1,0 +1,20 @@
+apiVersion: v1
+kind: Node
+metadata:
+  name: node-mo
+  annotations:
+    kwok.x-k8s.io/node: fake
+  labels:
+    kwok.x-k8s.io/node: fake    
+    workload: memory_optimized
+    kubernetes.io/hostname : node-mo
+spec: {}
+status:
+  capacity:
+    cpu: 48
+    memory: "384Gi"
+    pods: "110"
+  allocatable:
+    cpu: 48
+    memory: "384Gi"
+    pods: "110"

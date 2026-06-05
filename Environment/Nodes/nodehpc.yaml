@@ -1,0 +1,20 @@
+apiVersion: v1
+kind: Node
+metadata:
+  name: node-hpc
+  annotations:
+    kwok.x-k8s.io/node: fake
+  labels:
+    kwok.x-k8s.io/node: fake    
+    workload: HPC
+    kubernetes.io/hostname : node-hpc
+spec: {}
+status:
+  capacity:
+    cpu: 96
+    memory: "192Gi"
+    pods: "110"
+  allocatable:
+    cpu: 96
+    memory: "192Gi"
+    pods: "110"

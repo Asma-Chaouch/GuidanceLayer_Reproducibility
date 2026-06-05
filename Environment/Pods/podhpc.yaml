@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-hpc
+  labels: 
+    workload : HPC
+spec:
+  containers:
+    - name: pause
+      image: pause

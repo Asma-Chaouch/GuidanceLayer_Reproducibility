@@ -1,0 +1,33 @@
+# Terraform state
+*.tfstate
+*.tfstate.backup
+**/.terraform/
+tfplan
+*.tfplan
+
+# Secrets
+# Keep certs directories, but ignore generated certificate files
+ReCaP/webhook_configuration/certs/*.key
+ReCaP/webhook_configuration/certs/*.crt
+ReCaP/webhook_configuration/certs/*.csr
+
+RefINe/webhook_configuration/certs/*.key
+RefINe/webhook_configuration/certs/*.crt
+RefINe/webhook_configuration/certs/*.csr
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / logs
+.DS_Store
+Thumbs.db
+*.log
